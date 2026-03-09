@@ -45,6 +45,3 @@ No installation or build step is needed.
 - CSS3
 - Vanilla JavaScript (ES6)
 
-## Screenshots
-
-- Placeholder: Add screenshots of desktop and mobile preview here.
