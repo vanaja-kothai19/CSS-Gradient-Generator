@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Gradient Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="card" aria-labelledby="pageTitle">
+      <h1 id="pageTitle">CSS Gradient Generator</h1>
+
+      <div class="controls">
+        <label class="control control-full">
+          <span>Gradient Type</span>
+          <select id="gradientType">
+            <option value="linear">Linear Gradient</option>
+            <option value="radial">Radial Gradient</option>
+          </select>
+        </label>
+
+        <label class="control">
+          <span>Color 1</span>
+          <input id="color1" class="gradient-color" type="color" value="#ff6b6b">
+        </label>
+
+        <label class="control">
+          <span>Color 2</span>
+          <input id="color2" class="gradient-color" type="color" value="#4f46e5">
+        </label>
+
+        <label class="control control-full">
+          <span class="inline-label">
+            Linear Angle
+            <strong id="angleValue">120deg</strong>
+          </span>
+          <input id="angleSlider" type="range" min="0" max="360" value="120">
+        </label>
+
+        <div class="control control-full">
+          <span>Extra Colors (up to 5 total)</span>
+          <div id="extraColors" class="extra-colors"></div>
+          <button id="addColorBtn" class="btn btn-muted" type="button">Add Color</button>
+        </div>
+      </div>
+
+      <div class="action-row">
+        <button id="swapBtn" class="btn btn-muted" type="button">Swap Colors</button>
+        <button id="randomBtn" class="btn btn-muted" type="button">Random Gradient</button>
+      </div>
+
+      <div class="preview-wrap">
+        <div class="preview-top">
+          <span>Live Preview</span>
+          <span id="modeIndicator" class="angle-indicator">Mode: linear</span>
+        </div>
+        <div id="previewBox" class="preview-box preview-placeholder">
+          Change any control to generate a gradient preview
+        </div>
+      </div>
+
+      <div class="output-wrap">
+        <label for="cssOutput">Generated CSS</label>
+        <pre id="cssOutput" class="code-box"></pre>
+      </div>
+
+      <button id="copyBtn" class="btn btn-primary" type="button">Copy CSS</button>
+      <p id="message" class="message" aria-live="polite"></p>
+
+      <div class="history-wrap">
+        <div class="history-title">Recent Gradients</div>
+        <div id="historyList" class="history-list">
+          <p class="history-empty">No history yet.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
